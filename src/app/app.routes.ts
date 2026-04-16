@@ -2,6 +2,7 @@ import { Routes } from '@angular/router';
 import { Login } from './login/login';
 import { Dashboard } from './dashboard/dashboard';
 import { Product } from './product/product';
+import { SignalProduct } from './signal-product/signal-product';
 
 export const routes: Routes = [
    {
@@ -20,6 +21,10 @@ export const routes: Routes = [
     {
         path:'product/:id',
         component:Product
+    },
+    {
+        path:'signal-product',
+        component:SignalProduct
     },
      {
         path:'',

@@ -1,0 +1,9 @@
+<h3>products</h3>
+
+<input type="text" placeholder="Search" [value]="search()" (input)="search.set($event.target.value);updateURL()">
+
+<ul>
+    @for (item of filteredProducts(); track $index) {
+        <li>{{item}}</li>
+    }
+</ul>

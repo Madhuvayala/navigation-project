@@ -1,2 +1,19 @@
 <h2>Login Page</h2>
 <button (click)="login()">Login</button>
+
+<h3>user List</h3>
+
+<ul>
+    @for(user of users; track user.id){
+        <li>{{ user.name }}-{{ user.email }}</li>
+    }
+</ul>
+<hr>
+
+<h3>Users From Json server</h3>
+<ul>
+    @for(post of postData(); track post.id){
+        <li>{{ post.title }}-{{ post.views }} views</li>
+       
+    }
+</ul>
