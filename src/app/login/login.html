@@ -17,3 +17,15 @@
        
     }
 </ul>
+<hr>
+<input type="text" placeholder="EnterName" [value]="title()" (input)="title.set($event.target.value)">
+<input type="number" placeholder="Enter Views" [value]="views()">
+<button (click)="submitForm()">Submit</button>
+<br>
+<button  matButton="filled">Save</button>
+<hr>
+
+<mat-form-field appearance="outline">
+    <mat-label>Username</mat-label>
+    <input matInput placeholder="Enter your username">
+</mat-form-field>

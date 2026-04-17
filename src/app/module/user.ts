@@ -1,5 +1,5 @@
 export interface UserDetails {
-    id: string;
+    id?: string;
     title: string;
     views: number;
 }

@@ -1,14 +1,65 @@
 {
-  "$schema": "./node_modules/json-server/schema.json",
   "posts": [
-    { "id": "1", "title": "a title", "views": 100 },
-    { "id": "2", "title": "another title", "views": 200 }
+    {
+      "id": "1",
+      "title": "a title",
+      "views": 100
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200
+    },
+    {
+      "title": "trfy",
+      "views": 0,
+      "id": "ZWArim__OqI"
+    },
+    {
+      "title": "trfy",
+      "views": 0,
+      "id": "8o3GujP11f8"
+    },
+    {
+      "title": "trfy",
+      "views": 0,
+      "id": "ob3LHmRV15k"
+    },
+    {
+      "title": "trfysf",
+      "views": 0,
+      "id": "EmQAIQGLEJk"
+    },
+    {
+      "title": "sf",
+      "views": 0,
+      "id": "CprUGCqfC2s"
+    },
+    {
+      "title": "another",
+      "views": 0,
+      "id": "amjCqgg8zT0"
+    },
+    {
+      "title": "another title",
+      "views": 0,
+      "id": "Q56Q-rjFz2I"
+    }
   ],
   "comments": [
-    { "id": "1", "text": "a comment about post 1", "postId": "1" },
-    { "id": "2", "text": "another comment about post 1", "postId": "1" }
+    {
+      "id": "1",
+      "text": "a comment about post 1",
+      "postId": "1"
+    },
+    {
+      "id": "2",
+      "text": "another comment about post 1",
+      "postId": "1"
+    }
   ],
   "profile": {
     "name": "typicode"
-  }
+  },
+  "$schema": "./node_modules/json-server/schema.json"
 }
